@@ -1,14 +1,22 @@
 # buildbase
 
-> Polenist'in açık **yapı taşı kütüphanesi** — SaaS kurarken ihtiyacın olan hazır parçalar tek yerde.
+> Polenist'in **iç geliştirme kiti** — projelerimizde tekrar tekrar kullandığımız hazır yapı taşları. Yalnızca ekip içi kullanım içindir, herkese açık değildir.
 
-Yeni bir ürün planlarken buradan parça seçilir: birinden hazır **API kataloğu**, birinden **UI kiti**, birinden **auth** akışı, birinden **ödeme** bloğu. Her blok hem çalışan/incelenebilir bir proje, hem de planlama yaparken doğrudan kullanılabilen bir referans.
+Yeni bir ürün/özellik geliştirirken buradan parça seçilir: birinden hazır **API kataloğu**, birinden **UI kiti**, birinden **auth** akışı, birinden **ödeme** bloğu. Her blok hem çalışan/incelenebilir bir proje, hem de planlama yaparken doğrudan kullanılabilen bir referans.
 
-**Canlı site:** https://polenist.github.io/buildbase/ · (GitHub Pages)
+## Erişim
+
+Repo **private** — sadece Polenist ekibi. Barındırma yok; kiti yerelde aç:
+
+```bash
+git clone https://github.com/Polenist/buildbase.git
+cd buildbase
+open index.html          # ya da: python3 -m http.server 8080  →  http://localhost:8080
+```
 
 ## Nasıl kullanılır
 
-1. [`INDEX.md`](INDEX.md)'den ya da canlı siteden ihtiyacın olan **yeteneğe** göre blok seç.
+1. [`INDEX.md`](INDEX.md)'den ya da hub'ı (`index.html`) yerelde açarak ihtiyacın olan **yeteneğe** göre blok seç.
 2. Bloğun klasörüne gir, baştaki **kartı** (`README.md`) oku — ne işe yaradığı, ne zaman kullanılacağı, ne verdiği orada.
 3. Tam kod blokta: kopyala/uyarla. Ya da kartı doğrudan Claude'a yapıştırıp planlamada kullan.
 
@@ -35,4 +43,4 @@ Her blok = bir klasör + tepesinde standart **kart** (`README.md`, YAML frontmat
 
 ---
 
-Polenist tarafından derlenir. Listelenen kaynaklar ilgili üçüncü taraflara aittir.
+Polenist iç kullanım — yalnızca ekip içi. Listelenen kaynaklar ilgili üçüncü taraflara aittir.
