@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python (veri tazeleme araçları)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editör / IDE
+.vscode/
+.idea/
+*.swp
+
+# Geçici / log
+*.log
+tmp/

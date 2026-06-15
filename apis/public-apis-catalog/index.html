@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polenist · Açık API Kataloğu</title>
+  <meta name="description" content="public-apis reposundaki ücretsiz açık API'lerin kategorilere göre düzenlenmiş kataloğu. Her API için örnek istek formatı ve auth/CORS bilgisi." />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark"><img src="logo.png" alt="Polenist" /></span>
+        <div class="brand-text">
+          <h1>Polenist · Açık API Kataloğu</h1>
+          <p class="tagline">Her zaman erişilebilir, ücretsiz açık API'ler.</p>
+        </div>
+      </div>
+      <div class="header-stats" id="headerStats" aria-live="polite"></div>
+    </div>
+    <div class="search-row">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="API ara — isim veya açıklama…" autocomplete="off" />
+        <button id="clearSearch" class="clear-search" title="Temizle" aria-label="Aramayı temizle" hidden>×</button>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtreler">
+        <button class="chip is-active" data-filter="all">Tümü</button>
+        <button class="chip" data-filter="noauth">Auth gerektirmez</button>
+        <button class="chip" data-filter="https">HTTPS</button>
+        <button class="chip" data-filter="cors">CORS ✓</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Kategoriler">
+      <div class="sidebar-head">
+        <span>Kategoriler</span>
+        <button id="allCategoriesBtn" class="link-btn">Tümünü göster</button>
+      </div>
+      <nav id="categoryNav" class="category-nav"></nav>
+    </aside>
+
+    <section class="content" id="content">
+      <div id="resultMeta" class="result-meta"></div>
+      <div id="cards" class="cards"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <p>Eşleşen API bulunamadı.</p>
+        <button class="btn-ghost" id="resetFromEmpty">Filtreleri sıfırla</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Veri kaynağı: <a href="https://github.com/public-apis/public-apis" target="_blank" rel="noopener">public-apis/public-apis</a>
+      · Bu katalog topluluk verisini kategorize eder; API'ler üçüncü taraflara aittir.
+    </p>
+  </footer>
+
+  <script src="data/bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
