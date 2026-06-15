@@ -1,12 +1,10 @@
 # buildbase
 
-> Polenist'in **iç geliştirme kiti** — projelerimizde tekrar tekrar kullandığımız hazır yapı taşları. Yalnızca ekip içi kullanım içindir, herkese açık değildir.
+> Polenist'in **yapı taşı kiti** — geliştirme yaparken tekrar tekrar kullandığımız hazır parçaları bu şekilde derledik.
 
 Yeni bir ürün/özellik geliştirirken buradan parça seçilir: birinden hazır **API kataloğu**, birinden **UI kiti**, birinden **auth** akışı, birinden **ödeme** bloğu. Her blok hem çalışan/incelenebilir bir proje, hem de planlama yaparken doğrudan kullanılabilen bir referans.
 
-## Erişim
-
-Repo **private** — sadece Polenist ekibi. Barındırma yok; kiti yerelde aç:
+## Yerelde çalıştırma
 
 ```bash
 git clone https://github.com/Polenist/buildbase.git
@@ -43,4 +41,4 @@ Her blok = bir klasör + tepesinde standart **kart** (`README.md`, YAML frontmat
 
 ---
 
-Polenist iç kullanım — yalnızca ekip içi. Listelenen kaynaklar ilgili üçüncü taraflara aittir.
+Polenist için derlendi. Listelenen kaynaklar ilgili üçüncü taraflara aittir.
